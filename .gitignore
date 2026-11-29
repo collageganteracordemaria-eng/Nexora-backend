@@ -26,8 +26,7 @@ temp/
 .cache/
 *.tmp
 
-# Build y compilados
-dist/
+
 build/
 out/
 target/
